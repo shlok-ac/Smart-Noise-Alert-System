@@ -1,0 +1,32 @@
+# Build artifacts
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.eep
+*.map
+*.sym
+*.lss
+
+# Arduino IDE temporary files
+*.tmp
+*.bak
+*.log
+
+# Backup and temporary files
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Compiled library build folders
+libraries/*/build/
+
+# IDE settings
+.idea/
+*.iml
+.vscode/
