@@ -82,7 +82,6 @@ Smart-Noise-Alert-System/
 ├── .gitignore
 ├── LICENSE
 ├── README.md
-├── index.html
 │
 ├── documentation/
 │   ├── diagrams/
